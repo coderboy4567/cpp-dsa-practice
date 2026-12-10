@@ -9,6 +9,6 @@ int main() {
     for(int i=0; i<n; i++) {
         ans = arr[i] ^ ans;
     }
-    cout << "Duplicate element is = " << ans;
+    cout << "Unique Number is = " << ans;
     return 0;
 }
